@@ -1,0 +1,26 @@
+[
+  {
+    "id": "1",
+    "email": "alice.martin@example.com",
+    "firstname": "Alice",
+    "lastname": "Martin",
+    "password": "Password123",
+    "birthDate": "1999-05-14"
+  },
+  {
+    "id": "2",
+    "email": "yassine.benali@example.com",
+    "firstname": "Yassine",
+    "lastname": "Benali",
+    "password": "SecurePass7",
+    "birthDate": "2001-11-03"
+  },
+  {
+    "id": "3",
+    "email": "emma.durand@example.com",
+    "firstname": "Emma",
+    "lastname": "Durand",
+    "password": "MonMotDePasse9",
+    "birthDate": "1997-08-21"
+  }
+]
